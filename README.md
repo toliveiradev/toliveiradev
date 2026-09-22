@@ -12,7 +12,7 @@ I bridge the gap between rigorous mathematical/architectural research and solid 
 
 ## 🎓 Academic Background
 
-- **Post-graduate Specialization in AI** – UFV (In progress)
+- **Post-graduate Specialization in AI** – UFV (2026)
 - **BSc in Systems Analysis and Development** – ITE Bauru (2015)
 
 ## 🛠️ Stack & Research Toolkit
